@@ -1,0 +1,1 @@
+Put your own photos in this folder. Update the image src paths in index.html. See README.txt.
